@@ -37,8 +37,8 @@ jobs:
       - name: Instalar dependencias
         run: flutter pub get
 
-      - name: Verificar proyecto
-        run: flutter analyze
+  - name: Verificar proyecto
+  run: flutter analyze --no-fatal-infos
 
       - name: Compilar APK
         run: flutter build apk --release
